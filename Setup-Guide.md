@@ -15,3 +15,9 @@ nvm install 18.17.0
 # Set nvm to use the correct node version (replace 18.17.0 with the version you installed if different)
 nvm use 18.17.0
 ```
+Second, now that we have Node and its correct version installed, we now can grab the lucid files from the [github](https://github.com/josephdorman/lucid). You can either just download the respository as a ZIP file and then extract the files, or if you intend to do version control and edit/change or add to the bot you can run
+```
+# Clone the repository
+ssh clone git@github.com:josephdorman/lucid.git
+```
+And with that you should now have the bot files on your own system.
