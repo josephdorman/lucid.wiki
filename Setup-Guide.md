@@ -3,6 +3,13 @@ This guide will cover the basics of setting up lucid for your own personal use. 
 
 ## Node
 First this bot runs on Node, therefore we need to install it and its requirements first.
+
+Before installing node lets check if node is already installed
+```
+# Check current node version
+node -v
+```
+
 [Node Setup](https://nodejs.org/en/download/package-manager) is a perfect way to install these requirements for Linux, Windows, or MacOS.
 
 > [!WARNING]  
@@ -15,8 +22,10 @@ nvm install 18.17.0
 # Set nvm to use the correct node version (replace 18.17.0 with the version you installed if different)
 nvm use 18.17.0
 ```
+## FFMPEG
+Second installing FFMPEG is pretty straightforward, 
 ## Bot Files
-Second, now that we have Node and its correct version installed, we now can grab the lucid files from the [github](https://github.com/josephdorman/lucid). You can either just download the respository as a ZIP file and then extract the files, or if you intend to do version control and edit/change or add to the bot you can run
+Third, now that we have Node and its correct version installed, we now can grab the lucid files from the [github](https://github.com/josephdorman/lucid). You can either just download the respository as a ZIP file and then extract the files, or if you intend to do version control and edit/change or add to the bot you can run
 ```
 # Clone the repository
 ssh clone git@github.com:josephdorman/lucid.git
