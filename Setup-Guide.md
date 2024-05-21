@@ -3,7 +3,7 @@ This guide will cover the basics of setting up lucid for your own personal use. 
 
 # Installation
 First this bot runs on Node, therefore we need to install it and its requirements first.
-![Node Setup](https://nodejs.org/en/download/package-manager) is a perfect way to install these requirements for Linux, Windows, or MacOS.
+[Node Setup](https://nodejs.org/en/download/package-manager) is a perfect way to install these requirements for Linux, Windows, or MacOS.
 
 > [!WARNING]  
 > Lucid and its dependencies require a Node version of 18.17 or higher.
