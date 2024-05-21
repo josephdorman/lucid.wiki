@@ -1,0 +1,17 @@
+# Introduction
+This guide will cover the basics of setting up lucid for your own personal use. This guide will NOT cover how to change in-depth parts of the bot or add things to the bot (ex. commands, support for multiple servers, etc).
+
+# Installation
+First this bot runs on Node, therefore we need to install it and its requirements first.
+![Node Setup](https://nodejs.org/en/download/package-manager) is a perfect way to install these requirements for Linux, Windows, or MacOS.
+
+> [!WARNING]  
+> Lucid and its dependencies require a Node version of 18.17 or higher.
+
+If you accidentally install the wrong node version you can easily correct it by (replace NVM with FNM if using FNM)
+```
+# Install correct node version, can be 18.17.0 or higher
+nvm install 18.17.0
+# Set nvm to use the correct node version (replace 18.17.0 with the version you installed if different)
+nvm use 18.17.0
+```
