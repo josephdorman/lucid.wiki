@@ -56,7 +56,7 @@ WIP (update packages/download req in the bot files)
 ## Creating the App on Discord
 
 > [!CAUTION]  
-> NEVER show or share your Bots, APP ID, Public Key, Client ID or any secrets regarding your bot publicly EVER. Doing so will put your bot or even you at risk of being exploited or worse.
+> NEVER show or share your Bots, Token, APP ID, Public Key, Client ID or any secrets regarding your bot publicly EVER. Doing so will put your bot or even you at risk of being exploited or worse.
 
 Fourth, we are now going to create the bot app in discord itself so it can be invited to your own server and so its API code can be used in the bot files you just downloaded to connect the two. There will be two versions of this guide, a fast guide, and a more detailed in-depth guide that can be found [here](https://github.com/josephdorman/lucid/wiki/Create-Discord-App).
 
@@ -70,4 +70,32 @@ Fourth, we are now going to create the bot app in discord itself so it can be in
 8. Then finally select the server you want the bot to join.
 
 ## Connecting Discord App to Bot Files.
-Fifth we need to link the bot files that were downloaded to the discord app you just made, to do this we need the
+
+> [!CAUTION]  
+> Just like the section above, this will deal with the bots secrets like the Token, App ID. NEVER SHARE THESE SECRETS.
+
+Fifth we need to finally link the Discord App we made and the Bot Files we downloaded. Just like the section above there will be a fast guide, and a more detailed in-depth guide with pictures to help if you get stuck and can be found [here](https://github.com/josephdorman/lucid/wiki/Create-Discord-App) (also located at the bottom of the previous guide).
+
+1. Go to the directory of where you downloaded the bot files.
+2. In the bot files create an additional file called ".env".
+3. Open it up with Notepad or code editor.
+4. Copy the following into the file.
+
+img
+
+5. Click on the "General Information" setting and scroll to "application ID".
+6. Click the copy button and paste it in the file where it says APP_ID.
+7. Go to the bots settings and click the "Bot" tab.
+8. Scroll down to the section called "Token".
+9. Click "Reset Token" and copy and paste it in the file where it says BOT_TOKEN.
+10. Go to the discord server where you added the bot to
+11. Right click the server name at the top left and click "Copy Server ID".
+12. Paste the server id into the file where is says GUILD_ID.
+13. Save the file then you can close it.
+
+Now we have officially linked the bot files and the discord app together.
+
+## Hosting the Bot
+WIP
+
+
