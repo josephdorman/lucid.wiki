@@ -52,7 +52,11 @@ ssh clone git@github.com:josephdorman/lucid.git
 And with that you should now have the bot files on your own system.
 
 ## Creating the App on Discord
-Fourth, we are now going to create the bot app in discord itself so it can be invited to your own server and so its API code can be used in the bot files you just downloaded to connect the two. There will be two versions of this guide, a fast guide, and a more detailed in-depth guide that can be found here.
+
+> [!CAUTION]  
+> NEVER show or share your Bots, APP ID, Public Key, Client ID or any secrets regarding your bot publicly EVER. Doing so will put your bot or even you at risk of being exploited or worse.
+
+Fourth, we are now going to create the bot app in discord itself so it can be invited to your own server and so its API code can be used in the bot files you just downloaded to connect the two. There will be two versions of this guide, a fast guide, and a more detailed in-depth guide that can be found [here](https://github.com/josephdorman/lucid/wiki/Create-Discord-App).
 
 1. Login to Discord, go to advanced settings, enable developer mode, then click on discord api link in the setting desc.
 2. Navigate to applications at the top left, then click new application at the top right.
