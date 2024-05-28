@@ -13,6 +13,10 @@ From there click "Applications" that's in the top left corner, and it will proba
 
 ![discordBotName](https://github.com/josephdorman/lucid/blob/main/src/assets/discordBotName.png)
 
+Now we need to set the intents for the bot (what the has permission to see) click on the "Bot" tab in the settings on the right side, scroll down till you see "Privileged Gateway Intents" and in that section enable the setting called "Message Content Intent".
+
+![discordBotIntents](https://github.com/josephdorman/lucid/blob/main/src/assets/discordBotIntents.png)
+
 Then click on OAuth2 located in the list of setting on the left side, once clicked scroll down to the section "OAuth2 URL Generator" and check the bot that says "bot".
 
 ![discordOAuthP1](https://github.com/josephdorman/lucid/blob/main/src/assets/discordOAuthP1.png)
