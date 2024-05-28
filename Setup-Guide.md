@@ -51,6 +51,8 @@ ssh clone git@github.com:josephdorman/lucid.git
 ```
 And with that you should now have the bot files on your own system.
 
+WIP (update packages/download req in the bot files)
+
 ## Creating the App on Discord
 
 > [!CAUTION]  
@@ -61,7 +63,11 @@ Fourth, we are now going to create the bot app in discord itself so it can be in
 1. Login to Discord, go to advanced settings, enable developer mode, then click on discord api link in the setting desc.
 2. Navigate to applications at the top left, then click new application at the top right.
 3. Give the bot a name and click create.
-4. Go to the OAuth2 settings of the bot and check the "bot" box.
-5. A new window will appear below it and check "Administrator" box.
-6. Bottom of the page will have a URL, paste that URL into the browser.
-7. Then finally select the server you want the bot to join.
+4. Go to Bot settings and scroll to "Privileged Gateway Intents" section and turn on "Message Content Intent"
+5. Go to the OAuth2 settings of the bot and check the "bot" box.
+6. A new window will appear below it and check "Administrator" box.
+7. Bottom of the page will have a URL, paste that URL into the browser.
+8. Then finally select the server you want the bot to join.
+
+## Connecting Discord App to Bot Files.
+Fifth we need to link the bot files that were downloaded to the discord app you just made, to do this we need the
