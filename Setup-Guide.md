@@ -26,7 +26,20 @@ nvm install 18.17.0
 nvm use 18.17.0
 ```
 ## FFMPEG
-Second installing FFMPEG is pretty straightforward
+Second installing FFMPEG is pretty straightforward, depending on your operating system, Linux dist and or package manager, installing FFMPEG will differ in the methods of installation but all should be fairly similar and simple. The examples below will be using the "apt" package manager that is from Debian derived Linux dist (ex. Ubuntu)
+
+Its first a good idea to update and upgrade your current packages if not done recently.
+
+> [!WARNING]  
+> If system hasn't been updated recently it might not be able find the FFMPEG packages that needs to be installed.
+
+```
+# Update and upgrade your system replacing "apt" with the package manager from your own Linux dist.
+sudo apt update && sudo apt upgrade
+
+# Finally just install ffmpeg
+sudo apt install ffmpeg
+```
 
 WIP
 ## Bot Files
