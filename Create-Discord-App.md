@@ -1,3 +1,6 @@
+> [!CAUTION]  
+> EVEN though this guide and examples shows the bots secrets like APP ID, Public Key, Client ID for clarify and a deeper understanding, these secrets are no longer in use and have been quickly deleted to prevent attacks. NEVER show or share your bots secrets publicly EVER. Doing so will put your bot or even you at risk of being exploited or worse.
+
 If you got stuck or wanted a more in-depth guide of how to create the discord app portion of the bot, this should help you alot.
 
 First open up Discord and navigate to settings and click advanced, the first setting should be labeled "Developer Mode", turn that on and then in the description of that setting should be a link called "Discord API", click that and it should open up a new tab in your browser.
