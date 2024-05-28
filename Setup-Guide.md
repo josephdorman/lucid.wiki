@@ -43,10 +43,21 @@ sudo apt install ffmpeg
 ```
 
 ## Bot Files
-Third, now that we have Node and its correct version installed, we now can grab the lucid files from the [github](https://github.com/josephdorman/lucid). You can either just download the respository as a ZIP file and then extract the files, or if you intend to do version control and edit/change or add to the bot you can run. If you need additional help or get stuck, you can follow this official help guide from GitHub themselves,[GitHub Cloning a Repository](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository)
+Third, now that we have Node and its correct version installed, we now can grab the lucid files from the [github](https://github.com/josephdorman/lucid). You can either just download the respository as a ZIP file and then extract the files, or if you intend to do version control and edit/change or add to the bot you can run. If you need additional help or get stuck, you can follow this official help guide from GitHub themselves [here](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository).
 ```
 # Navigate to the directory you want the files in ex. /home/{user}/repos
 # Clone the repository
 ssh clone git@github.com:josephdorman/lucid.git
 ```
 And with that you should now have the bot files on your own system.
+
+## Creating the App on Discord
+Fourth, we are now going to create the bot app in discord itself so it can be invited to your own server and so its API code can be used in the bot files you just downloaded to connect the two. There will be two versions of this guide, a fast guide, and a more detailed in-depth guide that can be found here.
+
+1. Login to Discord, go to advanced settings, enable developer mode, then click on discord api link in the setting desc.
+2. Navigate to applications at the top left, then click new application at the top right.
+3. Give the bot a name and click create.
+4. Go to the OAuth2 settings of the bot and check the "bot" box.
+5. A new window will appear below it and check "Administrator" box.
+6. Bottom of the page will have a URL, paste that URL into the browser.
+7. Then finally select the server you want the bot to join.
