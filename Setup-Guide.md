@@ -22,6 +22,7 @@ If you accidentally install the wrong node version you can easily correct it by 
 ```
 # Install correct node version, can be 18.17.0 or higher
 nvm install 18.17.0
+
 # Set nvm to use the correct node version (replace 18.17.0 with the version you installed if different)
 nvm use 18.17.0
 ```
@@ -42,8 +43,9 @@ sudo apt install ffmpeg
 ```
 
 ## Bot Files
-Third, now that we have Node and its correct version installed, we now can grab the lucid files from the [github](https://github.com/josephdorman/lucid). You can either just download the respository as a ZIP file and then extract the files, or if you intend to do version control and edit/change or add to the bot you can run
+Third, now that we have Node and its correct version installed, we now can grab the lucid files from the [github](https://github.com/josephdorman/lucid). You can either just download the respository as a ZIP file and then extract the files, or if you intend to do version control and edit/change or add to the bot you can run. If you need additional help or get stuck, you can follow this official help guide from GitHub themselves,[GitHub Cloning a Repository](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository)
 ```
+# Navigate to the directory you want the files in ex. /home/{user}/repos
 # Clone the repository
 ssh clone git@github.com:josephdorman/lucid.git
 ```
